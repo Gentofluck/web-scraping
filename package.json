@@ -1,0 +1,13 @@
+{
+	"name": "web-scraping",
+	"version": "1.0.0",
+	"description": "Scrapy парсер статей по теме «Исследование эффективности методов адаптации цифровых интерфейсов под поведение их пользователей»",
+	"scripts": {
+		"setup": "python3 setup.py",
+		"crawl": "venv/bin/python -m scraper",
+		"query": "venv/bin/python llm/query_generator.py",
+		"filter": "venv/bin/python llm/article_filter.py",
+		"start": "npm run setup && npm run query && npm run crawl && npm run filter"
+	},
+	"author": "Gentofluck"
+}
